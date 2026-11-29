@@ -1,4 +1,4 @@
-from mutagen.id3 import ID3, ID3NoHeaderError, TXXX, COMM, TIT2, APIC
+from mutagen.id3 import ID3, ID3NoHeaderError, TXXX, COMM, TIT2, APIC, TIT2, TPE1, TALB, TCON
 
 FILENAME = "song.mp3"
 
@@ -12,8 +12,6 @@ def make_id3(fname):
     return tags
 
 tags = make_id3(FILENAME)
-
-from mutagen.id3 import TIT2, TPE1, TALB, TCON, COMM, TXXX
 
 tille ="ال"
 
